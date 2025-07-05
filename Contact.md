@@ -10,8 +10,8 @@ If you'd like to:
 
 Reach me here:
 
-- 📧  [Email:](mailto:rahul.kurra@triosstudent.com)
-- 💼  [LinkedIn:](https://www.linkedin.com/in/rahulkurra)
-- 🐙  [GitHub:](https://github.com/developertable)
+- 📧  [Email](mailto:rahul.kurra@triosstudent.com)
+- 💼  [LinkedIn](https://www.linkedin.com/in/rahulkurra)
+- 🐙  [GitHub](https://github.com/developertable)
 
 Thanks for visiting this wiki! 🙏
