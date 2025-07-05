@@ -1,6 +1,5 @@
 # 👨‍💻 About This Project
 
-Hi, I'm **Rahul Kurra**.  
 After years in the banking and finance world—working in mortgages and financial services—I made a bold decision to shift into **software development**.
 
 This project is the result of that journey:  
