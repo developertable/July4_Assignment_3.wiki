@@ -29,7 +29,9 @@ As someone from a mortgage and finance background, I wanted to:
 
 ### 📸 Screenshot (Demo)
 
-![Loan Calculator Preview](https://via.placeholder.com/600x300.png?text=Loan+Calculator+UI)
+![Loan Calculator Preview]
+![Screenshot 2025-07-04 at 20 34 33](https://github.com/user-attachments/assets/3e932e6f-0ebb-4cdc-8edf-2f65c8db1834)
+
 
 ---
 
