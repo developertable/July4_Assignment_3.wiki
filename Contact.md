@@ -12,6 +12,6 @@ Reach me here:
 
 - 📧 Email: [rahul.kurra@triosstudent.com](mailto:rahul.kurra@triosstudent.com)
 - 💼 LinkedIn: [linkedin.com/in/rahulkurra](https://www.linkedin.com/in/rahulkurra)
-- 🐙 GitHub: [github.com/developertable](https://github.com/developertable)
+- 🐙 GitHub: [https://github.com/developertable]
 
 Thanks for visiting this wiki! 🙏
